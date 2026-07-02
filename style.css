@@ -1,0 +1,573 @@
+/* ==========================
+   BOOSTX Gaming Website
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Cairo",sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0b0614;
+    background-image:url("assets/background.png");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+    color:#fff;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+section{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#a855f7;
+    margin-bottom:15px;
+}
+
+.section-title p{
+    color:#d5d5d5;
+    font-size:18px;
+}
+
+/* Loader */
+
+#loader{
+    position:fixed;
+    inset:0;
+    background:#090511;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    z-index:999999;
+    transition:.5s;
+}
+
+#loader img{
+    width:130px;
+}
+
+#loader h2{
+    margin-top:15px;
+    color:#a855f7;
+    letter-spacing:4px;
+}
+
+/* Progress */
+
+#progress-bar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:0;
+    height:4px;
+    background:#a855f7;
+    z-index:999999;
+}
+
+/* Navbar */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(12,8,20,.75);
+    backdrop-filter:blur(12px);
+    z-index:999;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img{
+    width:60px;
+}
+
+.logo span{
+    font-size:28px;
+    font-weight:900;
+    color:#a855f7;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.navbar ul li a{
+    transition:.3s;
+}
+
+.navbar ul li a:hover{
+    color:#c084fc;
+}
+
+#langBtn{
+    background:#7b2cff;
+    border:none;
+    color:#fff;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#langBtn:hover{
+    transform:scale(1.05);
+    background:#a855f7;
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero-logo{
+    width:180px;
+    margin:auto;
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-size:70px;
+    color:#a855f7;
+}
+
+.hero h2{
+    font-size:34px;
+    margin:15px 0;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#ddd;
+    line-height:1.8;
+}
+
+.main-btn{
+    margin-top:35px;
+    padding:16px 45px;
+    border:none;
+    background:#7b2cff;
+    color:#fff;
+    font-size:18px;
+    border-radius:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.main-btn:hover{
+    background:#a855f7;
+    transform:translateY(-5px);
+    box-shadow:0 0 30px #a855f7;
+}
+/* ==========================
+   Services
+========================== */
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.service-card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(168,85,247,.3);
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+    transition:.3s;
+    backdrop-filter:blur(10px);
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(168,85,247,.5);
+}
+
+.service-card i{
+    font-size:55px;
+    color:#a855f7;
+    margin-bottom:20px;
+}
+
+.service-card h3{
+    margin-bottom:15px;
+    font-size:26px;
+}
+
+.service-card p{
+    color:#d5d5d5;
+    line-height:1.8;
+}
+
+.disabled{
+    opacity:.6;
+}
+
+/* ==========================
+   Why
+========================== */
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.why-card{
+    background:rgba(255,255,255,.05);
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    border:1px solid rgba(168,85,247,.3);
+    transition:.3s;
+}
+
+.why-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(168,85,247,.4);
+}
+
+.why-card i{
+    font-size:45px;
+    color:#a855f7;
+    margin-bottom:18px;
+}
+
+.why-card h3{
+    margin-bottom:12px;
+}
+
+.why-card p{
+    color:#d5d5d5;
+}
+
+/* ==========================
+   FPS
+========================== */
+
+.fps-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.before,
+.after{
+    width:220px;
+    padding:35px;
+    text-align:center;
+    border-radius:20px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(168,85,247,.3);
+}
+
+.before span,
+.after span{
+    display:block;
+    margin-top:15px;
+    font-size:40px;
+    font-weight:bold;
+    color:#a855f7;
+}
+
+.arrow{
+    font-size:45px;
+    color:#a855f7;
+}
+/* ==========================
+   Order
+========================== */
+
+.order-box{
+    max-width:700px;
+    margin:auto;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(168,85,247,.3);
+    border-radius:20px;
+    padding:40px;
+    backdrop-filter:blur(12px);
+}
+
+.order-box label{
+    display:block;
+    margin:20px 0 10px;
+    font-size:18px;
+    font-weight:700;
+}
+
+.order-box select,
+.order-box input{
+    width:100%;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    background:#181028;
+    color:#fff;
+    font-size:17px;
+}
+
+.order-box select{
+    cursor:pointer;
+}
+
+.price-box{
+    margin:30px 0;
+    text-align:center;
+    background:#181028;
+    padding:20px;
+    border-radius:15px;
+    border:1px solid #a855f7;
+}
+
+.price-box h2{
+    margin-bottom:10px;
+}
+
+#price{
+    color:#a855f7;
+    font-size:35px;
+    font-weight:bold;
+}
+
+.payment-box{
+    margin:30px 0;
+    padding:25px;
+    border-radius:15px;
+    background:#181028;
+    text-align:center;
+}
+
+.payment-box h2{
+    color:#a855f7;
+    font-size:32px;
+    margin:10px 0;
+}
+
+.agree{
+    display:flex !important;
+    align-items:center;
+    gap:10px;
+    margin:20px 0;
+}
+
+.agree input{
+    width:20px;
+    height:20px;
+}
+
+#orderBtn{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:14px;
+    background:#7b2cff;
+    color:#fff;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#orderBtn:hover{
+    background:#a855f7;
+    box-shadow:0 0 25px #a855f7;
+    transform:translateY(-4px);
+}
+/* ==========================
+   Reviews
+========================== */
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.review-card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(168,85,247,.3);
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    transition:.3s;
+}
+
+.review-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(168,85,247,.5);
+}
+
+.review-card h3{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.review-card p{
+    color:#ddd;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+.review-card span{
+    color:#a855f7;
+    font-weight:bold;
+}
+
+/* ==========================
+   FAQ
+========================== */
+
+.faq-box{
+    max-width:900px;
+    margin:auto;
+}
+
+.faq-item{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(168,85,247,.3);
+    border-radius:15px;
+    padding:25px;
+    margin-bottom:20px;
+}
+
+.faq-item h3{
+    color:#a855f7;
+    margin-bottom:12px;
+}
+
+.faq-item p{
+    color:#ddd;
+    line-height:1.8;
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer{
+    background:#080410;
+    padding:60px 20px;
+    text-align:center;
+    border-top:1px solid rgba(168,85,247,.3);
+}
+
+.footer-logo{
+    width:100px;
+    margin:auto;
+    margin-bottom:20px;
+}
+
+footer h2{
+    color:#a855f7;
+    margin-bottom:15px;
+    font-size:36px;
+}
+
+footer p{
+    color:#bbb;
+    margin:10px 0;
+}
+
+/* ==========================
+   Animation
+========================== */
+
+.hidden{
+    opacity:0;
+    transform:translateY(40px);
+    transition:.8s;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:900px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .navbar ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:18px;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+    .hero h2{
+        font-size:28px;
+    }
+
+    .hero-logo{
+        width:140px;
+    }
+
+    section{
+        padding:70px 6%;
+    }
+
+}
